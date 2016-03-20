@@ -1,7 +1,7 @@
 # TODO List for Military Police (MP) Side
 
 ### Priority
-* 1
+* 1 Edit Backstory to new Storystyle.
 * 2
 * 3
 
